@@ -29,7 +29,7 @@ End users will be able to search and query user’ own reported incidents throug
 
 [[/Images/messaging-extension.png|Incident Reporter messaging extension]]
 
-#### Messaging extension for Support Professionals:
+#### Messaging extension for Incident Support Professionals:
 Incident Support Professionals will be able to search and query requests through the messaging extension (ME). It will have tabs for 
 -  *Urgent:* This tab will feature only those requests whose severity is Urgent
 - *Assigned:* This tab will feature all requests whose status is marked as Assigned.
