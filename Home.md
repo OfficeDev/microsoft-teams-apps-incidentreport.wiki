@@ -9,6 +9,7 @@ Using Incident Reporter bot in Microsoft Teams, helps you to easily and quickly 
 Incident Reporter works really well for help desk and support scenarios where there is no formal solution available. It also works well to provide mobile-first urgent assistance. 
 
 **Following are the features provided in Incident Reporter**
+
 An end-user interacting in Incident Reporter:
 
 #### End user commands
