@@ -23,7 +23,7 @@ An end-user interacting in Incident Reporter:
 [[/Images/new-request-SME-card.png|New request SME card]]
 
 #### Messaging extension for end users:
-End users will be able to search and query user’ own reported incidents through the messaging extension (ME) in the personal scope This will be useful in cases of if they want to get details regarding a particular incident or escalate an active incident which was not acted upon within a given timeframe. It will have tabs for 
+End users will be able to search and query user’ own reported incidents through the messaging extension (ME) in the personal scope This will be useful when the user wants to get details regarding a particular incident or escalate an active incident which was not acted upon within a given time-frame. It will have tabs for 
  - *Active*: This tab will feature only those incidents whose status is not Closed/Withdrawn 
  - *Closed* : This tab will feature only those incidents whose status is not Closed/Withdrawn
 
