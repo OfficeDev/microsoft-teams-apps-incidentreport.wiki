@@ -1,9 +1,9 @@
-Many large organizations today have rudimentary methods to report incidents. They rely on chat based messaging, e-mail and/or other adhoc channels to inform necessary parties about new incidents. Additionally, the information isn't usually easily auditable for root cause analyses/post mortems due to transient/one-off nature of e-mail or chat based messaging systems.
+Reporting and management of incidents in an organizations is often a manual process ripe for some efficiency gains. Users rely on chat based messaging, e-mail and/or other ad-hoc channels to inform necessary parties about new incidents. Additionally, the information isn't easily audit-able for root cause analyses/postmortems due to transient or one-off nature of e-mail or chat based messaging systems.
 
-Using Incident Reporter bot in Microsoft Teams, helps you to easily and quickly respond to, report and document incidents which would help  to deal with that incident responsibly.
-- automates the collection of the time, date and location of every incident
-- customizable incident reporting form based on your workplace needs
-- incidents reports in specialists team which allows for quick notification to the concerned people and track it to completion
+The Incident Reporter bot in Microsoft Teams, helps you to easily and quickly respond to, report and document incidents which helps deal with an incident with alacrity. The key features of this bot include:
+- Automates the collection of the time, date and location of every incident
+- Customizable incident reporting form based on your workplace needs
+- Incidents reports in specialists team which allows for quick notification to the relevant stakeholders and track it to completion
 
 ### Applicable scenarios:
 Incident Reporter works really well for help desk and support scenarios where there is no formal solution available. It also works well to provide mobile-first urgent assistance. 
