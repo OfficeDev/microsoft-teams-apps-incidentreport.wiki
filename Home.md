@@ -16,11 +16,11 @@ An end-user interacting in Incident Reporter:
 
 - *New Incident:* An End User will be able to report a new incident using New Incident Command. Once incident is submitted, user will be able to withdraw or edit the same incident. 
 
-[[/Images/new-request.png|New request]]
+[[/Images/01.png|New request]]
 
-[[/Images/new-request-submitted.png|New request submit]]
+[[/Images/07.jpg|New request submit]]
 
-[[/Images/new-request-SME-card.png|New request SME card]]
+[[/Images/Message-extensions.jpg|New request SME card]]
 
 #### Messaging extension for end users:
 End users will be able to search and query user’ own reported incidents through the messaging extension (ME) in the personal scope This will be useful when the user wants to get details regarding a particular incident or escalate an active incident which was not acted upon within a given time-frame. It will have tabs for 
