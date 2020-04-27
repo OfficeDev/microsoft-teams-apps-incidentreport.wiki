@@ -38,6 +38,7 @@ At this point you have 3 unique values:
 * Application (client) ID for the bot
 * Client secret for the bot
 * Directory (tenant) ID, which is the same for both apps
+* Application (client) ID for configuration app
 
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
@@ -69,6 +70,10 @@ We recommend that you copy these values into a text file, using an application l
 
 	3. **Tenant Id**: The tenant ID above
 
+	4. **Config App Client Id**: The application (client) ID of the configuration app
+
+	5. **Config Admin UPN**: Valid UPN for configuration app access.
+
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
 7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
@@ -81,7 +86,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 11. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 
-1. Once the deployment has finished, you would be directed to a page that has the following fields:
+12. Once the deployment has finished, you would be directed to a page that has the following fields:
 * botId - This is the Microsoft Application ID for the Incident Reporter bot.
 * appDomain - This is the base domain for the Incident Reporter Bot.
 * configurationAppUrl - This is the URL for the configuration web application.
