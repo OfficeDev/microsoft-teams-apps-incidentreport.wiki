@@ -33,7 +33,12 @@ Register two Azure AD applications in your tenant's directory: one for the bot, 
 
 6. Once the client secret is created, copy its **Value**; we will need it later.
 
-At this point you have 3 unique values:
+7. Go back to “App registrations”, then repeat steps 2-3 to create another Azure AD application for the configuration app.
+	1. **Name**: The name of your configuration app. We advise appending “Configuration” to the name of this app; for example, “Incident Reporter Configuration”.
+	2. **Supported account types**: Select "Account in this organizational directory only"
+	3. Leave the "Redirect URL" field blank for now.
+
+At this point you have 4 unique values:
 
 * Application (client) ID for the bot
 * Client secret for the bot
