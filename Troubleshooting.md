@@ -55,4 +55,23 @@ Steps to get team Id:
 
 **Didn't find your problem here?**
 
+### **2. The resource operation completed with terminal provisioning state 'Failed' or 'Conflict'**
+
+#### Description
+This may happen because the two app services are sharing same set of physical code base. It happens because of conflict of process allocation of app service since they are trying to access same physical files, as a result both app service deployment fails for the first time when deployed from ARM template.
+
+Error:The resource operation completed with terminal provisioning state 'Failed' or 'Conflict'
+
+#### Fix 
+In case of such a scenario, user needs to navigate to deployment center section of failed/conflict resources and  needs to 
+redeploy each app one by one. By  re-deploying  one app service at a time the issue/conflict will  get resolved. 
+
+Steps to re-deploy the app services:
+1. Navigate to the failed app service from ARM deployment page.
+2. Select "Deployment Center" in the left side navigation pane.
+3. Click on "Logs"
+4. Click on "Redeploy".It might take some time to reflect the status to deployment successful.
+
+Repeat the above steps for the second app service also.
+
 Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-apps-incidentreport/issues/new)
