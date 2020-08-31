@@ -26,9 +26,9 @@ Either register a new Microsoft Azure AD application or delete the bot registrat
 
 #### Description
 This may happen because the two app services are sharing same set of physical code base. It happens because of conflict of process allocation of app service since they are trying to access same physical files, as a result both app service deployment fails for the first time when deployed from ARM template.
-
-Error:The resource operation completed with terminal provisioning state 'Failed' or 'Conflict'
-
+```
+Error: The resource operation completed with terminal provisioning state 'Failed' or 'Conflict'
+```
 #### Fix 
 In case of such a scenario, user needs to navigate to deployment center section of failed/conflict resources and  needs to 
 redeploy each app one by one. By  re-deploying  one app service at a time the issue/conflict will  get resolved. 
