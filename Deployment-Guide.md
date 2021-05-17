@@ -96,7 +96,32 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 * appDomain - This is the base domain for the Incident Reporter Bot.
 * configurationAppUrl - This is the URL for the configuration web application.
 
-### Step 3: Create the Teams app packages
+## Step 3: Set up authentication for the configuration app
+
+1. Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebsites.net`. For example, if you chose "contosoincidentreport" as the base name, the configuration app will be at `https://contosoincidentreport-config.azurewebsites.net`
+
+2. Go back to the "App Registrations" page [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview).
+
+3. Click on the configuration app in the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
+
+4. Click on Add a platform, select Web.
+
+5. Add new entry to "Redirect URIs":
+	If your configuration app's URL is https://contosoincidentreport-config.azurewebsites.net, then add the following entry as the Redirect URIs:
+	- https://contosoincidentreport-config.azurewebsites.net
+
+	Note: Please refer to Step 3.1 for more details about the URL. 
+
+6. Under "Implicit grant", check "ID tokens" and "Access tokens". The reason to check "ID tokens" is because you are using only the accounts on your current Azure tenant and using that to authenticate yourself in the configuration app. Click configure.
+
+7. Add new entries to "Redirect URIs":
+	If your configuration app's URL is https://contosoincidentreport-config.azurewebsites.net, then add the following entry as the Redirect URIs:
+	- https://contosoincidentreport-config.azurewebsites.net/signin
+	- https://contosoincidentreport-config.azurewebsites.net/configuration
+
+8. Click "Save" to commit your changes.
+
+### Step 4: Create the Teams app packages
 
 Create two Teams app packages: one for end-users to install personally, and one to be installed to the experts team.
 
@@ -127,7 +152,7 @@ Create two Teams app packages: one for end-users to install personally, and one 
 7. Delete the `manifest.json` file.
 
 Repeat the steps above but with the file `Manifest\manifest_sme.json`. Name the resulting package `incidentreport-experts.zip`, so you know that this is the app for experts.
-### Step 4: Run the apps in Microsoft Teams
+### Step 5: Run the apps in Microsoft Teams
 1. If your tenant has sideloading apps enabled, you can install your app by following the instructions
 [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 
